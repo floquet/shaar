@@ -1,0 +1,20 @@
+# tools-git.txt
+#
+# Git and repository rescue tools
+
+git-all
+git-lfs
+gh
+
+# Repository surgery / recovery
+git-filter-repo
+
+# Better inspection and comparison
+tig
+meld
+
+# General rescue tools
+rsync
+tree
+file
+less

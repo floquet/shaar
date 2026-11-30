@@ -1,0 +1,34 @@
+#
+# Terminal-based Text Editors and IDEs
+# Linux-native apt packages only
+
+# --- The Standard Suite ---
+# Vim: The versatile industry standard
+vim
+vim-nox
+
+# Neovim: Modernized Vim with Lua support
+neovim
+
+# Nano: Simple, intuitive, and pre-installed on most systems
+nano
+
+# Emacs: Extensible, comprehensive editor
+emacs-nox
+
+# --- Lightweight & Alternative CLI Editors ---
+# Micro: Modern terminal editor with intuitive shortcuts (Ctrl+S, Ctrl+C)
+micro
+
+# Joe: Word-processor style terminal editor
+joe
+
+# Ed: The original line editor (Standard Unix)
+ed
+
+# --- Lightweight GUI/IDE-like (X11/Wayland compatible) ---
+# Geany: Fast, lightweight IDE for multiple languages
+geany
+
+# Kate: Advanced text editor from the KDE ecosystem
+kate

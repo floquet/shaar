@@ -1,0 +1,18 @@
+# Essential compiler and make toolset
+build-essential
+
+# Meta-build system for C/C++
+cmake
+
+# High-speed build executor
+ninja-build
+
+# Tool for managing library flags
+pkg-config
+
+# Modern replacement for pkg-config; essential for library discovery
+pkgconf
+
+# GNU build automation tools
+autoconf
+automake

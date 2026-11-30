@@ -1,0 +1,10 @@
+openssh-client
+openssh-server
+arping
+iputils-ping
+traceroute
+dnsutils
+net-tools
+iproute2
+curl
+wget

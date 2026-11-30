@@ -1,0 +1,47 @@
+#
+# Relational databases and data engineering
+#
+
+# --- SQLite Ecosystem ---
+# SQLite command-line interpreter
+sqlite3
+# SQLite development headers and libraries (required for building python-sqlite etc)
+libsqlite3-dev
+# Graphical database exploration
+sqlitebrowser
+
+# --- PostgreSQL Ecosystem ---
+# PostgreSQL client for connecting to remote/local servers
+postgresql-client
+# Full PostgreSQL server for local development
+postgresql
+# PostgreSQL development headers (required for psycopg2/sqlalchemy)
+libpq-dev
+
+# --- MySQL / MariaDB Ecosystem ---
+# MariaDB client tools
+mariadb-client
+# MariaDB server for local development
+mariadb-server
+# Development headers for MySQL/MariaDB drivers
+libmariadb-dev
+
+# --- NoSQL & Caching ---
+# Redis in-memory data store
+redis-server
+# Redis command-line tools
+redis-tools
+
+# --- Data Engineering & Manipulation ---
+# CSV inspection, conversion, and interrogation
+csvkit
+# High-performance command-line tool for JSON processing
+jq
+# General purpose data processing (sed, awk, grep are built-in, but these help)
+datamash
+# Tool for converting between various data formats (JSON, XML, CSV)
+yq
+
+# --- Database Migration & Versioning ---
+# Flyway or Liquibase (usually installed via Java/Zip, but ensure JRE is here)
+default-jre-headless
